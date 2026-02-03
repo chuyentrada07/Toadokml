@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <Style id="4">
+            <IconStyle id="5">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="6">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="9">
+            <IconStyle id="10">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="11">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="14">
+            <IconStyle id="15">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="16">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="19">
+            <IconStyle id="20">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="21">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="24">
+            <IconStyle id="25">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="26">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="29">
+            <IconStyle id="30">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="31">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="34">
+            <IconStyle id="35">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="36">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="39">
+            <IconStyle id="40">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="41">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="44">
+            <IconStyle id="45">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="46">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="49">
+            <IconStyle id="50">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="51">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="54">
+            <IconStyle id="55">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="56">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+        </Style>
+        <Style id="59">
+            <LineStyle id="60">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+            <PolyStyle id="61">
+                <color>640000ff</color>
+                <colorMode>normal</colorMode>
+                <fill>1</fill>
+                <outline>1</outline>
+            </PolyStyle>
+        </Style>
+        <Placemark id="3">
+            <name>Điểm 1.0</name>
+            <description>VN-2000: X=1543110.3791, Y=448534.4850
+WGS84: Lon=108.02546872, Lat=13.95258378</description>
+            <styleUrl>#4</styleUrl>
+            <Point id="2">
+                <coordinates>108.02546871667921,13.952583784006563,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="8">
+            <name>Điểm 2.0</name>
+            <description>VN-2000: X=1543068.4822, Y=448743.9760
+WGS84: Lon=108.02740834, Lat=13.95220885</description>
+            <styleUrl>#9</styleUrl>
+            <Point id="7">
+                <coordinates>108.02740834075868,13.952208851542531,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="13">
+            <name>Điểm 3.0</name>
+            <description>VN-2000: X=1543090.0835, Y=448748.2950
+WGS84: Lon=108.02744792, Lat=13.95240418</description>
+            <styleUrl>#14</styleUrl>
+            <Point id="12">
+                <coordinates>108.02744791570218,13.952404183688385,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="18">
+            <name>Điểm 4.0</name>
+            <description>VN-2000: X=1543311.8361, Y=448632.2352
+WGS84: Lon=108.02636968, Lat=13.95440652</description>
+            <styleUrl>#19</styleUrl>
+            <Point id="17">
+                <coordinates>108.02636968398528,13.954406519636969,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="23">
+            <name>Điểm 5.0</name>
+            <description>VN-2000: X=1543313.1296, Y=448625.0010
+WGS84: Lon=108.02630271, Lat=13.95441808</description>
+            <styleUrl>#24</styleUrl>
+            <Point id="22">
+                <coordinates>108.02630270659915,13.954418081221029,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="28">
+            <name>Điểm 6.0</name>
+            <description>VN-2000: X=1543308.1652, Y=448619.5064
+WGS84: Lon=108.02625194, Lat=13.95437311</description>
+            <styleUrl>#29</styleUrl>
+            <Point id="27">
+                <coordinates>108.02625194494625,13.954373108905648,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="33">
+            <name>Điểm 7.0</name>
+            <description>VN-2000: X=1543292.4401, Y=448603.5464
+WGS84: Lon=108.02610452, Lat=13.95423068</description>
+            <styleUrl>#34</styleUrl>
+            <Point id="32">
+                <coordinates>108.02610452330208,13.954230681788706,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="38">
+            <name>Điểm 8.0</name>
+            <description>VN-2000: X=1543233.0408, Y=448546.9484
+WGS84: Lon=108.02558180, Lat=13.95369275</description>
+            <styleUrl>#39</styleUrl>
+            <Point id="37">
+                <coordinates>108.02558179931069,13.95369274968552,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="43">
+            <name>Điểm 9.0</name>
+            <description>VN-2000: X=1543186.5423, Y=448504.0426
+WGS84: Lon=108.02518556, Lat=13.95327167</description>
+            <styleUrl>#44</styleUrl>
+            <Point id="42">
+                <coordinates>108.02518556160256,13.953271674383894,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="48">
+            <name>Điểm 10.0</name>
+            <description>VN-2000: X=1543135.1180, Y=448458.0946
+WGS84: Lon=108.02476126, Lat=13.95280602</description>
+            <styleUrl>#49</styleUrl>
+            <Point id="47">
+                <coordinates>108.02476126073483,13.952806019099038,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="53">
+            <name>Điểm 11.0</name>
+            <description>VN-2000: X=1543129.1772, Y=448459.9149
+WGS84: Lon=108.02477822, Lat=13.95275235</description>
+            <styleUrl>#54</styleUrl>
+            <Point id="52">
+                <coordinates>108.02477821771738,13.952752353046721,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="58">
+            <name>Ranh giới dự án</name>
+            <styleUrl>#59</styleUrl>
+            <LineString id="57">
+                <coordinates>108.02546871667921,13.952583784006563,0.0 108.02740834075868,13.952208851542531,0.0 108.02744791570218,13.952404183688385,0.0 108.02636968398528,13.954406519636969,0.0 108.02630270659915,13.954418081221029,0.0 108.02625194494625,13.954373108905648,0.0 108.02610452330208,13.954230681788706,0.0 108.02558179931069,13.95369274968552,0.0 108.02518556160256,13.953271674383894,0.0 108.02476126073483,13.952806019099038,0.0 108.02477821771738,13.952752353046721,0.0 108.02546871667921,13.952583784006563,0.0</coordinates>
+            </LineString>
+        </Placemark>
+    </Document>
+</kml>
